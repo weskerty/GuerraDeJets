@@ -19,4 +19,6 @@ Codigo: [FSS](LICENSE.md). Los modelos, mapas y sonidos mantienen la licencia de
 - F-16 de [Carlos.Maciel](https://sketchfab.com/3d-models/f16-c-falcon-4bc2ff75dc584af2afd0aa6bd8b79015), CC BY 4.0, con cambios.
 - Mapa de colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright) y edificios de Microsoft, ODbL.
 - Cielo de [Sierra Water](https://patch.gg/rehan/sierra-water), por Rehan, MIT.
+- Relieve: Terrain Tiles de [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
+- Aviso de suelo: [TheDeve](https://www.youtube.com/watch?v=z4e1U_qjNt4). Sonido al caer: [The flying Mylle](https://www.youtube.com/watch?v=BIXuFDndKko). Sin licencia indicada.
 - [Three.js](https://threejs.org/), MIT.
